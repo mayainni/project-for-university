@@ -1,0 +1,115 @@
+:root {
+  --primary: #3a5a9c;
+  --primary-dark: #2c4478;
+  --bg: #f4f6fa;
+  --card: #ffffff;
+  --border: #dde2ea;
+  --danger: #d9534f;
+  --text: #1f2937;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 20px 32px;
+}
+
+header h1 { margin: 0 0 12px 0; font-size: 22px; }
+
+nav { display: flex; gap: 8px; }
+
+.tab-btn {
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tab-btn.active { background: white; color: var(--primary-dark); font-weight: 600; }
+
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+
+.tab-content { display: none; background: var(--card); padding: 20px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.tab-content.active { display: block; }
+
+.entity-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+.entity-form input[type=text],
+.entity-form input[type=number],
+.entity-form select {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.checkbox-label { font-size: 14px; display: flex; align-items: center; gap: 6px; }
+
+.entity-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.entity-form button:hover { background: var(--primary-dark); }
+#author-cancel-btn, #book-cancel-btn { background: #9aa5b1; }
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+th { color: #6b7280; font-weight: 600; }
+
+.row-actions button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.row-actions .edit-btn { color: var(--primary); }
+.row-actions .delete-btn { color: var(--danger); }
+.row-actions button:hover { background: var(--bg); }
+
+.hidden { display: none !important; }
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--text);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.toast.error { background: var(--danger); }
